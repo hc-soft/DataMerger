@@ -1,0 +1,14 @@
+﻿################################################################################
+# Ce fichier .gitignore a été automatiquement créé par Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/DataMerger/bin/Debug
+/DataMerger/obj
+/DataMerger.Test/bin/Debug/netcoreapp3.1
+/DataMerger.Test/obj
+/Demo/DataMergerNetCoreDemo/bin/Debug/netcoreapp3.1
+/Demo/DataMergerNetCoreDemo/obj
+
+[Bb]in/
+[Oo]bj/

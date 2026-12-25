@@ -1,0 +1,23 @@
+f1.id;f1.name;f2.id;f2.name;f3.id;f3.name;fixed.id;fixed.name
+;;;;;;0001;Name 1    
+;;;;;;0002;Name 2    
+;;;;;;0004;Name 4    
+;;;;;;0005;Name 5    
+;;;;;;0006;Name 6    
+;;;;;;0008;Name 8    
+;;;;;;0009;Name 9    
+;;;;;;0010;Name 10   
+;;;;;;0013;Name 13   
+1;Name 1;1;Name 1;1;Name 1;;
+10;Name 10;;;10;Name 10;;
+12;Name 12;;;;;;
+;;;;13;Name 13;;
+;;;;2;Name 2;;
+;;3;Name 3;;;;
+;;34;Name 34;;;;
+4;Name 4;;;4;Name 4;;
+5;Name 5;5;Name 5;5;Name 5;;
+;;6;Name'' 6;6;Name 6;;
+7;Name 7;;;;;;
+;;8;Name, 8;8;Name 8;;
+9;Name 9;9;Name 9;9;Name 9;;
